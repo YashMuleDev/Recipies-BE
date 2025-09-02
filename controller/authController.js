@@ -8,6 +8,7 @@ const generateToken = (id) => {
 
 // Register a new user
 const registerUser = async (req, res) => {
+  console.log("Received data:", req.body);
   const { name, email, password } = req.body;
 
   try {

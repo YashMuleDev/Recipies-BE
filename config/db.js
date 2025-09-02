@@ -3,8 +3,9 @@ const User = require('../model/User');
 
 async function connect() {
     try {
-        const uri = 'mongodb+srv://vaishnavimunjal8:RbKJ89Yzvp6nZmAo@mongocluster01.ymvbj.mongodb.net/?retryWrites=true&w=majority&appName=MongoCluster01';
-        
+        // Use the previously present password (yash2004)
+        const uri = "mongodb+srv://Yash:yash2004@recipe.1hhzr.mongodb.net/?retryWrites=true&w=majority&appName=Recipe";
+
         await mongoose.connect(uri, {
             useNewUrlParser: true,
             useUnifiedTopology: true,

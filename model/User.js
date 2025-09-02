@@ -24,6 +24,7 @@ const userSchema = new mongoose.Schema(
       required: [true, 'Password is required'],
       minlength: [6, 'Password must be at least 6 characters long'],
     },
+    favorites: [{ type: mongoose.Schema.Types.ObjectId, ref: 'Recipe' }],
   },
   {
     timestamps: true, // Automatically adds createdAt and updatedAt fields
